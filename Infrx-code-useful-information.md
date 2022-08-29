@@ -1,0 +1,1 @@
+read_attr_boolean_res_t //this struct is defined in iws_methods.h
